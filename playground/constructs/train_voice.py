@@ -55,14 +55,18 @@ def main() -> None:
     ap.add_argument("--grad-accum", type=int, default=4)
     ap.add_argument("--max-len", type=int, default=512)
     ap.add_argument("--threads", type=int, default=0)
+    ap.add_argument("--device", default="", help="cpu, mps (Apple silicon) or cuda; default: best available")
     a = ap.parse_args()
     if a.threads:
         torch.set_num_threads(a.threads)
 
+    device = a.device or ("cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu")
+    print(f"device: {device}", flush=True)
     t0 = time.time()
     tok = AutoTokenizer.from_pretrained(a.base)
     dtype = torch.bfloat16
     model = AutoModelForCausalLM.from_pretrained(a.base, dtype=dtype, low_cpu_mem_usage=True)
+    model.to(device)
     model.config.use_cache = False
     model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
     model.enable_input_require_grads()
@@ -93,8 +97,8 @@ def main() -> None:
                 order = list(range(len(examples)))
                 rng.shuffle(order)
             ids, labels = examples[order.pop()]
-            with torch.autocast("cpu", dtype=dtype, enabled=not torch.cuda.is_available()):
-                loss = model(input_ids=ids, labels=labels).loss / a.grad_accum
+            with torch.autocast("cpu", dtype=dtype, enabled=device == "cpu"):
+                loss = model(input_ids=ids.to(device), labels=labels.to(device)).loss / a.grad_accum
             loss.backward()
             loss_sum += loss.item()
         torch.nn.utils.clip_grad_norm_(params, 1.0)

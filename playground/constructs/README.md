@@ -33,3 +33,30 @@ Last updated: 2026-12-04 22:00 UTC
 6.3. Memory works: with the adapters off, the base model given the card and memory said "I'm Mochi. I'm an AI creature made by CCN. I remember you asked about Pyon a few days ago." Newcomer cards were updated after each approved or rejected reply.
 6.4. The placeholder adapters drown out the card and the memory. They were trained on context-free one-liners, so with an adapter on, the creature ignored what it remembered, and Onigiri dodged "are you an AI?" (that draft was rejected). For the real data: train with the persona card as the system turn (md_to_sharegpt's `build_records(system_prompt=...)`), include replies that use remembered facts, and include several "are you an AI?" exchanges per creature.
 6.5. Discourse limits met: posts under `min_post_length` (20) and all-capital posts are refused by default (the sandbox lowered the first to 10 and allowed capitals); MCP calls are rate-limited per user, so `creature.py` waits and retries.
+
+7. First real training run, on Dara's Mac mini (team-written Pyon conversations).
+7.1. Data stays off GitHub: `data/` is ignored. Put the team's file at `playground/constructs/data/pyon-newcomer-conversations.txt`.
+7.2. The #008 change Dara asked for (4 Dec 2026, 23:10 UTC): create `data/overrides-ai-wording.txt` holding only this block. It replaces #008 and adds just the word "AI" to each creature line:
+
+        Characters
+        ──────────
+
+        008
+        Newcomer: Are you a real person?
+        Mochi: I’m Mochi, a little AI creature made by Computational Classnotes.
+        Onigiri: I’m Onigiri, another CCN AI creature. We act out the stories you build.
+
+7.3. Persona cards: `cards/mochi.md` and `cards/onigiri.md` currently hold only the name and the truth line. Replace them with the team's cards (from `cards/TEMPLATE.md`) before training if they are ready; the card goes into every training row.
+7.4. Commands, from `playground/constructs/`:
+
+        python3 -m venv ~/ccn-venv && source ~/ccn-venv/bin/activate
+        pip install torch transformers peft datasets accelerate sentencepiece protobuf pyyaml requests
+        python fetch_model.py ai/gemma4:e2b-safetensors ~/ccn-models/gemma4-e2b
+        python fetch_model.py ai/gemma4:e2b-q4_K_M ~/ccn-models/gemma4-e2b-gguf
+        python pyon_to_training.py data/pyon-newcomer-conversations.txt data/rows --override data/overrides-ai-wording.txt
+        python train_voice.py --base ~/ccn-models/gemma4-e2b --data data/rows/mochi.jsonl   --out data/adapters/mochi   --epochs 2
+        python train_voice.py --base ~/ccn-models/gemma4-e2b --data data/rows/onigiri.jsonl --out data/adapters/onigiri --epochs 2
+
+    `pyon_to_training.py` should report 168 rows per creature (templated trick sections cut to 12 each; `--per-templated` changes that). `train_voice.py` picks Apple's GPU (mps) when present; `--device cpu` forces CPU (about 17 minutes per creature on 4 cloud CPU cores). Loss should fall from about 9 to under 2.
+7.5. Serving and testing: build llama.cpp (`brew install llama.cpp` gives `llama-server`; the converter is `convert_lora_to_gguf.py` in the llama.cpp source, needing `pip install gguf`), then `serve.sh ~/ccn-models/gemma4-e2b ~/ccn-models/gemma4-e2b-gguf/gemma-4-E2B-it-Q4_K_M.gguf data/adapters <llama.cpp source dir>` and, in another terminal, `python eval_voices.py`, which asks base, Mochi and Onigiri the same fixed questions, including "Are you an AI?".
+7.6. Not yet tested: the mps path (the sandbox had no Apple hardware) and Homebrew's llama-server with serve.sh (serve.sh expects `<llama.cpp>/build/bin/llama-server`; with Homebrew, point it at the source dir after building, or edit the last line to call `llama-server`).
