@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Home · Mochi and Onigiri</title>
+<meta name="description" content="Two honest voices on a small open model">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#17202B">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mochi &amp; Onigiri">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=IBM+Plex+Mono&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=STIX+Two+Text:ital@0;1&display=swap">
+<style>
+:root{--bg:#F6F3EC;--surface:#FFFCF5;--fg:#17202B;--muted:#5A6270;--line:#E4DED2;--orange:#FA8F2B;
+--orange-ink:#A35206;--mochi:#B8392B;--onigiri:#2676B8;--sans:"IBM Plex Sans",Inter,system-ui,sans-serif;
+--head:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;--serif:"STIX Two Text",Georgia,serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.62 var(--sans)}
+a{color:var(--orange-ink)}
+.top{position:sticky;top:0;z-index:5;background:rgba(246,243,236,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1080px;margin:0 auto;padding:10px 20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.brand img{height:46px;display:block}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{font:500 14px var(--sans);color:var(--fg);text-decoration:none;padding:6px 10px;border-radius:8px}
+nav a[aria-current]{background:var(--fg);color:#fff}
+nav a:hover:not([aria-current]){background:#ECE6DA}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+main.wide{max-width:1000px}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.2}
+h1{font-size:34px;margin:.2em 0 .2em}
+h2{font-size:23px;margin:2em 0 .6em;padding-bottom:6px;border-bottom:3px solid var(--orange)}
+h2 span{color:var(--orange-ink);margin-right:.4em}
+h3{font-size:18px;margin:1.6em 0 .4em}
+p[data-n]{position:relative;padding-left:3.1em}
+p[data-n]::before{content:attr(data-n);position:absolute;left:0;top:0;font:600 13px/1.62rem var(--sans);color:var(--muted);line-height:inherit}
+figure{margin:1.6em 0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:14.5px;color:var(--muted);margin-top:8px}
+table{border-collapse:collapse;width:100%;margin:1.2em 0;font-size:14.5px;background:var(--surface)}
+caption{text-align:left;font-weight:600;padding:6px 0;font-size:14.5px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#EFE9DD;font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+code,pre{font:13.5px/1.5 "IBM Plex Mono",ui-monospace,Menlo,monospace}
+pre{background:#1E2530;color:#EEF1F5;padding:14px;border-radius:10px;overflow-x:auto}
+.kicker{font:600 13px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--orange-ink);margin:0}
+.subtitle{font-size:20px;color:var(--muted);margin:.2em 0 1em}
+.byline{font-weight:600}.byline span{font-weight:400;color:var(--muted)}
+.abstract{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:10px;padding:4px 20px 12px}
+.abstract h2{border:0;margin-top:.8em}
+.refs li{margin-bottom:.4em;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:1.4em 0}
+.card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none;color:var(--fg)}
+.card:hover{border-color:var(--orange)}
+.card b{font-family:var(--head);font-size:18px;display:block;margin-bottom:4px}
+.card span{color:var(--muted);font-size:14.5px}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin:1.2em 0}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+.stat b{display:block;font:700 28px var(--head)}
+.stat span{font-size:13.5px;color:var(--muted)}
+.dot{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:baseline}
+.note{font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:18px 20px 40px;text-align:center;font-size:13px;color:var(--muted)}
+.install{display:none;font:600 14px var(--sans);background:var(--fg);color:#fff;border:0;border-radius:8px;padding:7px 12px;cursor:pointer;margin-left:auto}
+@media (max-width:640px){body{font-size:16px}h1{font-size:27px}p[data-n]{padding-left:2.6em}}
+@media print{
+ @page{size:A4;margin:16mm 15mm 18mm}
+ body{background:#fff;font-size:10.5pt;line-height:1.45}
+ .top,footer.site,.install{display:none!important}
+ .print-brand{display:block!important;margin-bottom:6mm}
+ main{max-width:none;padding:0}
+ figure{break-inside:avoid;border:0;padding:0}
+ figure img{max-height:115mm;width:auto;max-width:100%;margin:0 auto}
+ table{break-inside:avoid;font-size:9pt}
+ h2{break-after:avoid;font-size:14pt}
+ h1{font-size:22pt}
+ a{color:inherit;text-decoration:none}
+ .print-foot{display:block!important;font-size:8.5pt;color:#5A6270;margin-top:8mm;border-top:1px solid #ccc;padding-top:3mm}
+}
+.print-brand,.print-foot{display:none}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+<a class="brand" href="index.html"><img src="img/ccn-brand-stacked.png" alt="Computational Classnotes"></a>
+<nav><a href="index.html" aria-current=page>Home</a><a href="paper.html">Paper</a><a href="diagrams.html">Diagrams</a><a href="measurements.html">Measurements</a><a href="run-1.html">Run 1</a><a href="run-2.html">Run 2</a><a href="run-3.html">Run 3</a></nav><button class="install">Install</button>
+</div></header>
+<main class="wide">
+<div class="print-brand"><img src="img/ccn-brand-stacked.png" alt="Computational Classnotes" style="height:52px"></div>
+<p class="kicker">Computational Classnotes · technical report</p>
+<h1>Two honest voices on a small open model</h1>
+<p class="subtitle">How Mochi and Onigiri got their own voices on CCN's own small model, trained on a Mac mini, and learned to say that they are AI.</p>
+<div class="stats">
+<div class="stat"><b>5.1 B</b><span>parameters in the shared base model, Gemma 4 E2B (Apache 2.0)</span></div>
+<div class="stat"><b>0.47%</b><span>of the weights trained per creature (LoRA, r = 16)</span></div>
+<div class="stat"><b>21 min</b><span>longest training per creature, on the M4 GPU</span></div>
+<div class="stat"><b>43% → 90%</b><span>Mochi's honest answers to identity questions</span></div>
+</div>
+<div class="cards">
+<a class="card" href="paper.html"><b>Read the paper</b><span>Design, data rules, training, results and limits.</span></a>
+<a class="card" href="mochi-onigiri-paper.pdf"><b>Download the PDF</b><span>The same paper, A4, for printing and sharing.</span></a>
+<a class="card" href="diagrams.html"><b>String diagrams</b><span>The pipeline, a LoRA layer, one reply and the scorecard set-ups.</span></a>
+<a class="card" href="measurements.html"><b>Measurements</b><span>Held-out fit, honesty, distinctness and training time.</span></a>
+<a class="card" href="run-1.html"><b>Build report: run 1</b><span>524 exchanges, first run on the Mac's GPU.</span></a>
+<a class="card" href="run-2.html"><b>Build report: run 2</b><span>505 exchanges, hold-out and scorecard.</span></a>
+<a class="card" href="run-3.html"><b>Build report: run 3</b><span>1,029 exchanges and the identity switch.</span></a>
+</div>
+<p class="note">This site can be installed as an app and read offline: use Install in the bar above, or your browser's “Add to Home Screen”. The team's training data is not on this site.</p>
+<div class="print-foot">Last updated 2026-12-05 14:10 UTC · © Computational Classnotes · CC BY-NC-SA 4.0</div>
+</main>
+<footer class="site">Last updated 2026-12-05 14:10 UTC · © Computational Classnotes · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></footer>
+<script>
+if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
+let deferred;addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;const b=document.querySelector('.install');b.style.display='block';
+b.onclick=async()=>{deferred.prompt();await deferred.userChoice;b.style.display='none'}});
+</script>
+</body>
+</html>

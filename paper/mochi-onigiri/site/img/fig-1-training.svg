@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 690" width="780" height="690" role="img" aria-label="Figure 1. One training run as a string diagram">
+<title>Figure 1. One training run as a string diagram</title>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g transform="translate(0,0)"><path d="M200,610 L200,543" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M260,610 L260,543" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M170,487 C170,424.5 180,424.5 180,362" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M230,487 C230,334.5 370,334.5 370,182" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M230,487 C230,334.5 370,334.5 370,182" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M290,487 C290,424.5 600,424.5 600,362" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M290,487 C290,424.5 600,424.5 600,362" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M470,610 L470,470" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M470,470 C470,416.0 230,416.0 230,362" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M470,470 C470,416.0 230,416.0 230,362" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M470,470 C470,326.0 410,326.0 410,182" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M470,470 C470,326.0 410,326.0 410,182" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M470,470 C470,416.0 550,416.0 550,362" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M60,610 L60,430" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M60,430 C60,396.0 130,396.0 130,362" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M720,610 L720,430" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M720,430 C720,396.0 650,396.0 650,362" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M180,308 C180,245.0 330,245.0 330,182" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M600,308 C600,245.0 460,245.0 460,182" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M395,128 L395,78" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="130.0" y="487.0" width="200" height="56" rx="7" fill="#FFFFFF" stroke="#17202B" stroke-width="2.4"/>
+<text x="230" y="516" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">split</text>
+<text x="230" y="534" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="11.5" fill="#5A6270">pyon_to_training · split_holdout</text>
+<rect x="105.0" y="308.0" width="150" height="54" rx="7" fill="#FDE3C8" stroke="#17202B" stroke-width="2.4"/>
+<text x="180" y="336" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">train</text>
+<text x="180" y="354" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="11.5" fill="#5A6270">LoRA r=16 · 2 epochs</text>
+<rect x="525.0" y="308.0" width="150" height="54" rx="7" fill="#FDE3C8" stroke="#17202B" stroke-width="2.4"/>
+<text x="600" y="336" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">train</text>
+<text x="600" y="354" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="11.5" fill="#5A6270">LoRA r=16 · 2 epochs</text>
+<rect x="280.0" y="128.0" width="230" height="54" rx="7" fill="#FFFFFF" stroke="#17202B" stroke-width="2.4"/>
+<text x="395" y="156" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">score</text>
+<text x="395" y="174" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="11.5" fill="#5A6270">held-out loss · honesty · memory</text>
+<circle cx="200" cy="610" r="4.5" fill="#17202B"/>
+<text x="200" y="636" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">T</text>
+<circle cx="260" cy="610" r="4.5" fill="#17202B"/>
+<text x="260" y="636" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">O</text>
+<text x="168" y="440" text-anchor="end" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="16" fill="#2A4A80">R<tspan baseline-shift='sub' font-size='12'>M</tspan></text>
+<text x="288" y="336" text-anchor="end" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="16" fill="#2A4A80">H</text>
+<text x="478" y="402" text-anchor="start" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="16" fill="#2A4A80">R<tspan baseline-shift='sub' font-size='12'>O</tspan></text>
+<circle cx="470" cy="610" r="4.5" fill="#17202B"/>
+<text x="470" y="636" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">θ</text>
+<circle cx="470" cy="470" r="5.5" fill="#17202B"/>
+<circle cx="60" cy="610" r="4.5" fill="#17202B"/>
+<text x="60" y="636" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">C<tspan baseline-shift='sub' font-size='12'>M</tspan></text>
+<circle cx="720" cy="610" r="4.5" fill="#17202B"/>
+<text x="720" y="636" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">C<tspan baseline-shift='sub' font-size='12'>O</tspan></text>
+<text x="192" y="250" text-anchor="end" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="16" fill="#2A4A80">ΔW<tspan baseline-shift='sub' font-size='12'>M</tspan></text>
+<text x="588" y="250" text-anchor="start" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="16" fill="#2A4A80">ΔW<tspan baseline-shift='sub' font-size='12'>O</tspan></text>
+<circle cx="395" cy="78" r="4.5" fill="#17202B"/>
+<text x="395" y="64" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">S</text>
+<text x="390" y="676" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="12.5" fill="#5A6270">T team-written conversations · O agreed edits · θ Gemma 4 E2B weights · C persona cards · R rows · H held out</text></g>
+<rect x="70" y="16" width="22" height="16" rx="3" fill="#ECE8DF" stroke="#17202B" stroke-width="1.5"/>
+<text x="100" y="29" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="13" fill="#5A6270">frozen (base model)</text>
+<rect x="235" y="16" width="22" height="16" rx="3" fill="#FDE3C8" stroke="#17202B" stroke-width="1.5"/>
+<text x="265" y="29" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="13" fill="#5A6270">trained (LoRA voice)</text>
+<rect x="400" y="16" width="22" height="16" rx="3" fill="#DDEBD8" stroke="#17202B" stroke-width="1.5"/>
+<text x="430" y="29" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="13" fill="#5A6270">a person</text>
+<rect x="565" y="16" width="22" height="16" rx="3" fill="#FFFFFF" stroke="#17202B" stroke-width="1.5"/>
+<text x="595" y="29" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="13" fill="#5A6270">program step</text>
+</svg>

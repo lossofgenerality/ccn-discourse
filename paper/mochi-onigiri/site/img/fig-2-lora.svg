@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="880" height="380" role="img" aria-label="Figure 2. A LoRA layer as a sum of string diagrams">
+<title>Figure 2. A LoRA layer as a sum of string diagrams</title>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g transform="translate(0,0)"><path d="M110,300 L110,70" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M320,300 L320,70" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M630,300 L630,70" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="65.0" y="155.0" width="90" height="60" rx="7" fill="#FFFFFF" stroke="#17202B" stroke-width="2.4"/>
+<text x="110" y="192" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">W′</text>
+<rect x="275.0" y="155.0" width="90" height="60" rx="7" fill="#ECE8DF" stroke="#17202B" stroke-width="2.4"/>
+<text x="320" y="192" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">W</text>
+<rect x="590.0" y="215.0" width="80" height="46" rx="7" fill="#FDE3C8" stroke="#17202B" stroke-width="2.4"/>
+<text x="630" y="245" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">A</text>
+<rect x="590.0" y="109.0" width="80" height="46" rx="7" fill="#FDE3C8" stroke="#17202B" stroke-width="2.4"/>
+<text x="630" y="139" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">B</text>
+<circle cx="110" cy="300" r="4.5" fill="#17202B"/>
+<text x="110" y="326" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">d<tspan baseline-shift='sub' font-size='12'>in</tspan></text>
+<circle cx="110" cy="70" r="4.5" fill="#17202B"/>
+<text x="110" y="56" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">d<tspan baseline-shift='sub' font-size='12'>out</tspan></text>
+<text x="215" y="194" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="normal" font-size="30" fill="#17202B">=</text>
+<circle cx="320" cy="300" r="4.5" fill="#17202B"/>
+<text x="320" y="326" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">d<tspan baseline-shift='sub' font-size='12'>in</tspan></text>
+<circle cx="320" cy="70" r="4.5" fill="#17202B"/>
+<text x="320" y="56" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">d<tspan baseline-shift='sub' font-size='12'>out</tspan></text>
+<text x="430" y="194" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="normal" font-size="30" fill="#17202B">+</text>
+<text x="505" y="194" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="24" fill="#17202B">α⁄r</text>
+<circle cx="630" cy="300" r="4.5" fill="#17202B"/>
+<text x="630" y="326" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">d<tspan baseline-shift='sub' font-size='12'>in</tspan></text>
+<circle cx="630" cy="70" r="4.5" fill="#17202B"/>
+<text x="630" y="56" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">d<tspan baseline-shift='sub' font-size='12'>out</tspan></text>
+<text x="640" y="192" text-anchor="start" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="16" fill="#2A4A80">16</text>
+<text x="745" y="140" text-anchor="start" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="12" fill="#5A6270">B starts at 0,</text>
+<text x="745" y="156" text-anchor="start" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="12" fill="#5A6270">so W′ = W</text>
+<text x="745" y="172" text-anchor="start" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="12" fill="#5A6270">before training</text>
+<text x="440" y="352" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="12.5" fill="#5A6270">A wire labelled n carries a vector of n numbers.</text>
+<text x="440" y="370" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="12.5" fill="#5A6270">In every attention (q, k, v, o) and MLP (gate, up, down) projection of the language model · α = 32, r = 16</text></g>
+
+</svg>

@@ -1,0 +1,28 @@
+{
+ "name": "Mochi and Onigiri: two honest voices",
+ "short_name": "Mochi & Onigiri",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F6F3EC",
+ "theme_color": "#17202B",
+ "description": "CCN's technical report on per-character voices for Mochi and Onigiri on a small open model.",
+ "icons": [
+  {
+   "src": "img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

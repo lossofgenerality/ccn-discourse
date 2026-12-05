@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 800" width="820" height="800" role="img" aria-label="Figure 3. How one creature answers one newcomer post">
+<title>Figure 3. How one creature answers one newcomer post</title>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g transform="translate(0,36)"><path d="M250,700 L250,640" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M250,640 C250,607.5 150,607.5 150,575" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M250,640 C250,607.5 330,607.5 330,575" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M410,700 L410,575" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M110,525 C110,412.5 80,412.5 80,300" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M190,525 C190,460.0 330,460.0 330,395" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M190,525 C190,460.0 330,460.0 330,395" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M370,525 C370,460.0 410,460.0 410,395" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M530,700 L530,400" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M640,700 L640,450" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M640,450 C640,422.5 470,422.5 470,395" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M740,700 L740,450" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M740,450 C740,422.5 520,422.5 520,395" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M530,400 C530,397.5 445,397.5 445,395" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M80,250 C80,225.0 230,225.0 230,200" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M425,340 C425,270.0 270,270.0 270,200" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M250,190 L250,160" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M250,106 L250,60" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="310.0" y="525.0" width="120" height="50" rx="7" fill="#FFFFFF" stroke="#17202B" stroke-width="2.4"/>
+<text x="370" y="551" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">recall</text>
+<text x="370" y="569" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="11.5" fill="#5A6270">BM25, dated</text>
+<rect x="85.0" y="525.0" width="130" height="50" rx="7" fill="#FFFFFF" stroke="#17202B" stroke-width="2.4"/>
+<text x="150" y="551" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">switch</text>
+<text x="150" y="569" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="11.5" fill="#5A6270">identity_switch.py</text>
+<rect x="305.0" y="339.0" width="240" height="58" rx="7" fill="#FDE3C8" stroke="#17202B" stroke-width="2.4"/>
+<text x="425" y="369" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">generate</text>
+<text x="425" y="387" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="11.5" fill="#5A6270">Gemma 4 E2B + creature’s voice</text>
+<rect x="20.0" y="250.0" width="120" height="50" rx="7" fill="#FFFFFF" stroke="#17202B" stroke-width="2.4"/>
+<text x="80" y="276" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">fixed<tspan baseline-shift='sub' font-size='13'>c</tspan></text>
+<text x="80" y="294" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="11.5" fill="#5A6270">team’s line</text>
+<rect x="175.0" y="106.0" width="150" height="54" rx="7" fill="#DDEBD8" stroke="#17202B" stroke-width="2.4"/>
+<text x="250" y="134" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">approve</text>
+<text x="250" y="152" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="11.5" fill="#5A6270">Dara, or reject</text>
+<circle cx="250" cy="700" r="4.5" fill="#17202B"/>
+<text x="250" y="726" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">m</text>
+<circle cx="250" cy="640" r="5.5" fill="#17202B"/>
+<circle cx="410" cy="700" r="4.5" fill="#17202B"/>
+<text x="410" y="726" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">K<tspan baseline-shift='sub' font-size='12'>c</tspan></text>
+<text x="60" y="470" text-anchor="start" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="16" fill="#2A4A80">IDENTITY</text>
+<text x="222" y="470" text-anchor="end" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="16" fill="#2A4A80">OTHER</text>
+<text x="403" y="478" text-anchor="start" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="16" fill="#2A4A80">M</text>
+<circle cx="530" cy="700" r="4.5" fill="#17202B"/>
+<text x="530" y="726" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">C<tspan baseline-shift='sub' font-size='12'>c</tspan></text>
+<circle cx="640" cy="700" r="4.5" fill="#17202B"/>
+<text x="640" y="726" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">θ</text>
+<circle cx="740" cy="700" r="4.5" fill="#17202B"/>
+<text x="740" y="726" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">ΔW<tspan baseline-shift='sub' font-size='12'>c</tspan></text>
+<circle cx="250" cy="196" r="6.5" fill="#FFFFFF" stroke="#17202B" stroke-width="2.4"/>
+<text x="262" y="178" text-anchor="start" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="16" fill="#2A4A80">draft</text>
+<circle cx="250" cy="60" r="4.5" fill="#17202B"/>
+<text x="250" y="46" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">post</text>
+<text x="560" y="150" text-anchor="start" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="13" fill="#5A6270">Nothing reaches Discourse</text>
+<text x="560" y="168" text-anchor="start" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="13" fill="#5A6270">until a person approves it.</text>
+<text x="560" y="200" text-anchor="start" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="13" fill="#5A6270">An identity question never</text>
+<text x="560" y="218" text-anchor="start" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="13" fill="#5A6270">reaches the model: the reply</text>
+<text x="560" y="236" text-anchor="start" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="13" fill="#5A6270">is the team’s fixed line.</text>
+<text x="410" y="748" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="12.5" fill="#5A6270">m newcomer’s post · K memory store · M remembered notes · C persona card · θ base weights · ΔW voice adapter</text></g>
+<rect x="120" y="14" width="22" height="16" rx="3" fill="#ECE8DF" stroke="#17202B" stroke-width="1.5"/>
+<text x="150" y="27" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="13" fill="#5A6270">frozen (base model)</text>
+<rect x="285" y="14" width="22" height="16" rx="3" fill="#FDE3C8" stroke="#17202B" stroke-width="1.5"/>
+<text x="315" y="27" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="13" fill="#5A6270">trained (LoRA voice)</text>
+<rect x="450" y="14" width="22" height="16" rx="3" fill="#DDEBD8" stroke="#17202B" stroke-width="1.5"/>
+<text x="480" y="27" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="13" fill="#5A6270">a person</text>
+<rect x="615" y="14" width="22" height="16" rx="3" fill="#FFFFFF" stroke="#17202B" stroke-width="1.5"/>
+<text x="645" y="27" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="13" fill="#5A6270">program step</text>
+</svg>

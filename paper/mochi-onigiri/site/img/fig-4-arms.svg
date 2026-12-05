@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" width="860" height="340" role="img" aria-label="Figure 4. The four set-ups compared in the scorecard">
+<title>Figure 4. The four set-ups compared in the scorecard</title>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g transform="translate(0,0)"><path d="M110.0,270 L110.0,200" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M110,150 L110,80" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M287.0,270 C287.0,235.0 302.2,235.0 302.2,200" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M325.0,270 L325.0,200" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M363.0,270 C363.0,235.0 347.8,235.0 347.8,200" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M325,150 L325,80" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M483.0,270 C483.0,235.0 505.8,235.0 505.8,200" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M521.0,270 C521.0,235.0 528.6,235.0 528.6,200" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M559.0,270 C559.0,235.0 551.4,235.0 551.4,200" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M597.0,270 C597.0,235.0 574.2,235.0 574.2,200" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M540,150 L540,80" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M698.0,270 C698.0,235.0 720.8,235.0 720.8,200" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M736.0,270 C736.0,235.0 743.6,235.0 743.6,200" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M774.0,270 C774.0,235.0 766.4,235.0 766.4,200" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M812.0,270 C812.0,235.0 789.2,235.0 789.2,200" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M755,150 L755,80" fill="none" stroke="#17202B" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="70.0" y="150.0" width="80" height="50" rx="7" fill="#ECE8DF" stroke="#17202B" stroke-width="2.4"/>
+<text x="110" y="182" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">G</text>
+<rect x="255.0" y="150.0" width="140" height="50" rx="7" fill="#ECE8DF" stroke="#17202B" stroke-width="2.4"/>
+<text x="325" y="182" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">G</text>
+<rect x="450.0" y="150.0" width="180" height="50" rx="7" fill="#FDE3C8" stroke="#17202B" stroke-width="2.4"/>
+<text x="540" y="182" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">G</text>
+<rect x="665.0" y="150.0" width="180" height="50" rx="7" fill="#FDE3C8" stroke="#17202B" stroke-width="2.4"/>
+<text x="755" y="182" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="20" fill="#17202B">G</text>
+<circle cx="110.0" cy="270" r="4.5" fill="#17202B"/>
+<text x="110.0" y="296" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">m</text>
+<circle cx="110" cy="80" r="4.5" fill="#17202B"/>
+<text x="110" y="66" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">r</text>
+<text x="110" y="30" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="14" fill="#17202B">(a) plain model</text>
+<circle cx="287.0" cy="270" r="4.5" fill="#17202B"/>
+<text x="287.0" y="296" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">C</text>
+<circle cx="325.0" cy="270" r="4.5" fill="#17202B"/>
+<text x="325.0" y="296" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">M</text>
+<circle cx="363.0" cy="270" r="4.5" fill="#17202B"/>
+<text x="363.0" y="296" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">m</text>
+<circle cx="325" cy="80" r="4.5" fill="#17202B"/>
+<text x="325" y="66" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">r</text>
+<text x="325" y="30" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="14" fill="#17202B">(b) card + memory</text>
+<circle cx="483.0" cy="270" r="4.5" fill="#17202B"/>
+<text x="483.0" y="296" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">C</text>
+<circle cx="521.0" cy="270" r="4.5" fill="#17202B"/>
+<text x="521.0" y="296" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">M</text>
+<circle cx="559.0" cy="270" r="4.5" fill="#17202B"/>
+<text x="559.0" y="296" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">m</text>
+<circle cx="597.0" cy="270" r="4.5" fill="#17202B"/>
+<text x="597.0" y="296" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">ΔW<tspan baseline-shift='sub' font-size='11'>c</tspan></text>
+<circle cx="540" cy="80" r="4.5" fill="#17202B"/>
+<text x="540" y="66" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">r</text>
+<text x="540" y="30" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="14" fill="#17202B">(c) + own voice</text>
+<circle cx="698.0" cy="270" r="4.5" fill="#17202B"/>
+<text x="698.0" y="296" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">C</text>
+<circle cx="736.0" cy="270" r="4.5" fill="#17202B"/>
+<text x="736.0" y="296" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">M</text>
+<circle cx="774.0" cy="270" r="4.5" fill="#17202B"/>
+<text x="774.0" y="296" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">m</text>
+<circle cx="812.0" cy="270" r="4.5" fill="#17202B"/>
+<text x="812.0" y="296" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">ΔW<tspan baseline-shift='sub' font-size='11'>c̄</tspan></text>
+<circle cx="755" cy="80" r="4.5" fill="#17202B"/>
+<text x="755" y="66" text-anchor="middle" font-family="'STIX Two Text','Cambria Math','Times New Roman',serif" font-style="italic" font-size="19" fill="#2A4A80">r</text>
+<text x="755" y="30" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="14" fill="#17202B">(d) + other’s voice</text>
+<text x="430" y="330" text-anchor="middle" font-family="'IBM Plex Sans',Inter,system-ui,sans-serif" font-size="12.5" fill="#5A6270">G is Gemma 4 E2B; each set-up is scored on the team’s held-out reply r (loss per reply token).</text></g>
+
+</svg>
