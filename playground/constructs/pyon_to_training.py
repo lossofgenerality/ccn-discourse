@@ -38,7 +38,7 @@ def parse(path: Path) -> list[dict]:
         if re.fullmatch(r"─{3,}", line):
             section = lines[i - 1].strip()
             continue
-        if re.fullmatch(r"\d{3}", line):
+        if re.fullmatch(r"\d{3,4}", line):
             cur = {"n": line, "section": section}
             blocks.append(cur)
             continue
